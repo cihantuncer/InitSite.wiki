@@ -1,3 +1,4 @@
+```
 # Certificate Settings ---------------------------------------------------
 
 ### Create Certificate Files for Deployed Sites. (Optional) ##############
@@ -147,3 +148,4 @@ dns_reloadAction="killall -s SIGHUP dnsmasq"
 #dns_reloadAction="killall -s SIGHUP dnsmasq"
 
 ########################################################################
+```
