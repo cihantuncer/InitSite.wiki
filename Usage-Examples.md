@@ -85,12 +85,15 @@ initsite cert delete "mysite.home"
 # Show current PHP version of provided domain.
 initsite php ver "mysite.home"
 
-# Renew/Generate ssl certificate (also changes vhost file certificate parameters) to domain.
-initsite cert renew "mysite.home"
+# Change current PHP version of provided domain.
+initsite php ver "mysite.home" 8.3
+```
 
-# Generate ssl certificate for domain.
-initsite cert create "mysite.home"
+## Info,Help Commands
+```
+# Show general infos.
+initsite info
 
-# Delete domain's ssl certificate.
-initsite cert delete "mysite.home"
+# Get Help
+initsite help
 ```
