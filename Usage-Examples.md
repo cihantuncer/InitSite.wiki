@@ -96,4 +96,7 @@ initsite info
 
 # Get Help
 initsite help
+
+# Get Command Help
+initsite <command> --help
 ```
