@@ -7,8 +7,7 @@
 - Dns entries will be added to internal, local dns records for domain and aliases.
 - -a, -pv flags are optional.<br>
 
-*Note: Don't provide domains with www prefix. It will be added automatically.*
-
+*Note: Don't provide domains with www prefix. They will be added automatically.*
 ```
 initsite deploy mysite.home -a "mysite.loc my.loc" -pv "7.4"
 ```
@@ -27,22 +26,27 @@ initsite undeploy mysite.home
 ```
 initsite alias 
 ```
-
 <br>
 
-### Add "mysite.internal ms.fun" aliases to enabled "mysite.home" website.<br>
-*Note: Don't provide domains with www prefix. It will be added automatically.*
+### Show alias infos for provided domain.
+```
+initsite alias info "mysite.home"
+```
+<br>
 
+### Add aliases to domain.<br>
+*Note: Don't provide domains with www prefix. They will be added automatically.*
 ```
 initsite alias add "mysite.internal ms.fun" mysite.home
 ```
-
 <br>
 
-### Remove "mysite.internal ms.fun" aliases to "mysite.home" website
+### Remove aliases from domain.<br>
+*Note: Don't provide domains with www prefix. They will be added automatically.*
 ```
 initsite alias add "mysite.internal ms.fun" mysite.home
 ```
-
 <br>
+
+
 
