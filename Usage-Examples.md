@@ -5,18 +5,44 @@
 - Php version will be defined to vhost file.
 - SSL certificate will be generated and defined to vhost file.
 - Dns entries will be added to internal, local dns records for domain and aliases.
-- -a, -pv flags are optional.
+- -a, -pv flags are optional.<br>
+
+*Note: Don't provide domains with www prefix. It will be added automatically.*
 
 ```
 initsite deploy mysite.home -a "mysite.loc my.loc" -pv "7.4"
 ```
----
 
 ### Undeploy website.
 - Vhost file will be removed, site will be disabled.
 - SSL certificate will be deleted.
 - Dns entries will be removed from internal, local dns records for domain and aliases.
-
 ```
 initsite undeploy mysite.home
 ```
+
+## Alias Processes
+
+### Show alias infos for all enabled sites.
+```
+initsite alias 
+```
+
+<br>
+
+### Add "mysite.internal ms.fun" aliases to enabled "mysite.home" website.<br>
+*Note: Don't provide domains with www prefix. It will be added automatically.*
+
+```
+initsite alias add "mysite.internal ms.fun" mysite.home
+```
+
+<br>
+
+### Remove "mysite.internal ms.fun" aliases to "mysite.home" website
+```
+initsite alias add "mysite.internal ms.fun" mysite.home
+```
+
+<br>
+
